@@ -1,29 +1,25 @@
-<img src="./midnight.svg" width="100%" alt="Subhyansh Singh — Full-stack development and computer vision">
+<img width="100%" src="./art/observatory.svg" alt="Subhyansh Singh • Full-stack development and computer vision • India">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/subhyansh-singh-49347a291/">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://github.com/subhyansh?tab=repositories">All repositories</a> &nbsp; · &nbsp;
-  <a href="https://page-pulse-swart.vercel.app/">Try Page Pulse ↗</a>
-</p>
+<p align="center"><a href="https://www.linkedin.com/in/subhyansh-singh-49347a291/"><b>LinkedIn</b></a> &nbsp; · &nbsp; <a href="https://page-pulse-swart.vercel.app/"><b>Try Page Pulse</b></a> &nbsp; · &nbsp; <a href="https://github.com/subhyansh?tab=repositories"><b>All repositories</b></a></p>
 
-I'm Subhyansh, a computer science undergraduate in Jamshedpur, India. I build web apps and experiment with computer vision. My projects range from spotting missing alt text on a webpage to detecting smoke in an image.
+<img width="100%" src="./art/about.svg" alt="About me. B.Tech in Computer Science. Jamshedpur, India. Building tools to inspect websites and manage leads. Detecting fire and smoke in images">
 
 ## Selected projects
 
-<p><strong><a href="https://github.com/subhyansh/page-pulse">Page Pulse</a></strong> &nbsp; <code>JavaScript</code><br>
-Check a website’s response time, headings and missing image alt text from a single URL.</p>
+<a href="https://github.com/subhyansh/page-pulse"><img width="100%" src="./art/page-pulse.svg" alt="Page Pulse — Check response time, headings and missing image alt text. JavaScript   /   SEO analysis"></a>
 
-<p><strong><a href="https://github.com/subhyansh/LeadDesk-Mini">LeadDesk Mini</a></strong> &nbsp; <code>React · Express · PostgreSQL</code><br>
-Manage sales leads through a React interface backed by Express and PostgreSQL.</p>
+<a href="https://github.com/subhyansh/LeadDesk-Mini"><img width="100%" src="./art/LeadDesk-Mini.svg" alt="LeadDesk Mini — Track sales leads in a full-stack web app. React   /   Express   /   PostgreSQL"></a>
 
-<p><strong><a href="https://github.com/subhyansh/fire-smoke-detection">Fire & Smoke Detection</a></strong> &nbsp; <code>Jupyter · YOLOv12</code><br>
-Train a YOLOv12 model to locate fire and smoke in images.</p>
+<a href="https://github.com/subhyansh/fire-smoke-detection"><img width="100%" src="./art/fire-smoke-detection.svg" alt="Fire &amp; Smoke Detection — Train an object detector to locate fire and smoke in images. YOLOv12   /   Jupyter Notebook"></a>
 
-<p><strong><a href="https://github.com/subhyansh/ResultX">ResultX</a></strong> &nbsp; <code>JavaScript</code><br>
-Compare student CGPAs and calculate academic rankings.</p>
+<a href="https://github.com/subhyansh/ResultX"><img width="100%" src="./art/ResultX.svg" alt="ResultX — Rank students by comparing their CGPAs. JavaScript   /   Academic rankings"></a>
 
-## Tools I use
+## My toolkit
 
-**Web** &nbsp; JavaScript · React · Node.js · Express · PostgreSQL  
-**Machine learning** &nbsp; Python · Jupyter Notebook · YOLOv12  
-**Other languages** &nbsp; C · Java
+<img width="100%" src="./art/toolkit.svg" alt="Python, JavaScript, C, Java, React, Node.js, Express, PostgreSQL, YOLOv12, Jupyter, Git, GitHub and VS Code">
+
+## GitHub activity
+
+<a href="https://github.com/subhyansh#js-contribution-activity"><img width="100%" src="./art/activity.svg" alt="Open my GitHub contribution history"></a>
+
+<a href="https://www.linkedin.com/in/subhyansh-singh-49347a291/"><img width="100%" src="./art/contact.svg" alt="Connect with Subhyansh on LinkedIn"></a>
