@@ -11,7 +11,7 @@
 
 ## 🎯 About Me
 
-<a href="https://github.com/abhisheknaiidu"><img align="right" width="400" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" alt="Coding animation by Abhishek Naidu" /></a>
+<img align="right" width="400" src="./midnight-code.gif" alt="Developer coding beside a sleeping cat overlooking the city at night" />
 
 ```yaml
 name: Subhyansh Singh
